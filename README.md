@@ -11,12 +11,12 @@ Battlesnake starter in OCaml.
 ```bash
 opam init
 eval $(opam env)
+opam install --deps-only --yes .
 ```
 
 ## Build
 
 ```bash
-opam install --deps-only --yes .
 dune build
 ```
 
