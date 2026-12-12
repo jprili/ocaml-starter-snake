@@ -9,8 +9,8 @@ Battlesnake starter in OCaml.
 ## Setup Environment
 
 ```bash
+opam init
 eval $(opam env)
-opam switch .
 ```
 
 ## Build
