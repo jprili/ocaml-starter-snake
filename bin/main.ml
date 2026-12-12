@@ -1,5 +1,6 @@
 open Snake
 
+(* Entry point of the application. Will run on http://localhost:8080 by default *)
 let () =
   Dream.run
   @@ Dream.logger
