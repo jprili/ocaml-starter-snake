@@ -25,3 +25,4 @@ dune build
 ```bash
 dune exec snake
 ```
+By default, the server will run on `http://localhost:8080`.
