@@ -2,11 +2,15 @@
 
 Battlesnake starter in OCaml.
 
+## Prerequisites
+* [OCaml](https://ocaml.org/)
+  * Dune (see installation instructions in OCaml site)
+
 ## Setup Environment
 
 ```bash
-opam switch .
 eval $(opam env)
+opam switch .
 ```
 
 ## Build
@@ -19,5 +23,5 @@ dune build
 ## Run
 
 ```bash
-dune exec camelsnake
+dune exec snake
 ```
