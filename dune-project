@@ -1,11 +1,11 @@
 (lang dune 3.25)
 
-(name camelsnake)
+(name ocaml_snake)
 
 (generate_opam_files true)
 
 (source
- (github jprili/camelsnake))
+ (github jprili/ocaml-starter-snake))
 
 (authors "Author Name <author@example.com>")
 
@@ -16,7 +16,7 @@
 (documentation https://url/to/documentation)
 
 (package
- (name camelsnake)
+ (name ocaml_snake)
  (synopsis "A short synopsis")
  (description "A longer description")
  (depends ocaml dream ppx_yojson_conv)

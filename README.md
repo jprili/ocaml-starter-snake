@@ -1,6 +1,6 @@
-# camelsnake
+# OCaml Starter Snake
 
-Battlesnake implementation in OCaml.
+Battlesnake starter in OCaml.
 
 ## Setup Environment
 

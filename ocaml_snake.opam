@@ -6,9 +6,9 @@ maintainer: ["Maintainer Name <maintainer@example.com>"]
 authors: ["Author Name <author@example.com>"]
 license: "LICENSE"
 tags: ["add topics" "to describe" "your" "project"]
-homepage: "https://github.com/jprili/camelsnake"
+homepage: "https://github.com/jprili/ocaml-starter-snake"
 doc: "https://url/to/documentation"
-bug-reports: "https://github.com/jprili/camelsnake/issues"
+bug-reports: "https://github.com/jprili/ocaml-starter-snake/issues"
 depends: [
   "dune" {>= "3.25"}
   "ocaml"
@@ -30,5 +30,5 @@ build: [
     "@doc" {with-doc}
   ]
 ]
-dev-repo: "git+https://github.com/jprili/camelsnake.git"
+dev-repo: "git+https://github.com/jprili/ocaml-starter-snake.git"
 x-maintenance-intent: ["(latest)"]

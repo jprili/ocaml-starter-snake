@@ -1,6 +1,6 @@
 (executable
- (public_name camelsnake)
+ (public_name snake)
  (name main)
- (libraries camelsnake dream)
+ (libraries snake dream)
  (preprocess (pps lwt_ppx ppx_yojson_conv))
 )
