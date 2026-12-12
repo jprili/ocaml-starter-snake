@@ -1,3 +1,5 @@
+(** JSON schema definition as defined in https://docs.battlesnake.com/api/ *)
+
 open Ppx_yojson_conv_lib.Yojson_conv.Primitives
 
 type info_response = {
@@ -106,10 +108,21 @@ type move_t = {
   mutable right : bool;
 }
 
+(** [author_name] is the name of the author *)
+let author_name = "your-name"
+
+(** [snake_colour] is the colour of the snake in hex *)
+let snake_colour = "#c0ffee"
+
+(** [list_of_moves m] converts a direction string into a [move_t] of the
+    corresponding direction. *)
 let list_of_moves (m : move_t) =
   [ ("up", m.up); ("down", m.down); ("left", m.left); ("right", m.right) ]
 
 (* region CALLBACK_HANDLERS *)
+
+(** [handle_move] returns a [move_response_t] with one of the direction strings
+    given the board's state. *)
 let handle_move game_state =
   (* up, down, left, right*)
   let available_moves = { up = true; down = true; left = true; right = true } in
@@ -164,8 +177,8 @@ let handle_move game_state =
 let on_info _ =
   {
     apiversion = "1";
-    author = "your-name";
-    color = "#c0ffee";
+    author = author_name;
+    color = snake_colour;
     head = "default";
     tail = "default";
   }
