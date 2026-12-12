@@ -7,13 +7,11 @@
 (source
  (github jprili/ocaml-starter-snake))
 
-(authors "Author Name <author@example.com>")
+(authors "James Paolo Rili <jprili@proton.me>")
 
-(maintainers "Maintainer Name <maintainer@example.com>")
+(maintainers "James Paolo Rili <jprili@proton.me>")
 
 (license LICENSE)
-
-(documentation https://url/to/documentation)
 
 (package
  (name ocaml_snake)

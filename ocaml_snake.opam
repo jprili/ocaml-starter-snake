@@ -2,12 +2,11 @@
 opam-version: "2.0"
 synopsis: "A short synopsis"
 description: "A longer description"
-maintainer: ["Maintainer Name <maintainer@example.com>"]
-authors: ["Author Name <author@example.com>"]
+maintainer: ["James Paolo Rili <jprili@proton.me>"]
+authors: ["James Paolo Rili <jprili@proton.me>"]
 license: "LICENSE"
 tags: ["add topics" "to describe" "your" "project"]
 homepage: "https://github.com/jprili/ocaml-starter-snake"
-doc: "https://url/to/documentation"
 bug-reports: "https://github.com/jprili/ocaml-starter-snake/issues"
 depends: [
   "dune" {>= "3.25"}
