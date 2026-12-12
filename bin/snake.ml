@@ -164,7 +164,7 @@ let handle_move game_state =
 let on_info _ =
   {
     apiversion = "1";
-    author = "jprili";
+    author = "your-name";
     color = "#c0ffee";
     head = "default";
     tail = "default";
